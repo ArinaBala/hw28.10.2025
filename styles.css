@@ -1,0 +1,56 @@
+h2{
+
+    color:cornflowerblue;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: left;
+}
+div{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 5px;
+    padding: 5px;
+    text-align: justify;
+    
+   
+}
+
+.fixed{
+    position: fixed;
+    left: 100px;
+    top: 50px;
+
+    border: 1px solid magenta;
+    background-color: pink;
+}
+
+.relative{
+    position: relative;
+    left: 20px;
+    top: -20px;
+    width: 75%;
+    
+    border: 1px solid orangered;
+    background-color: orange;
+}
+
+.absolute{
+    position: absolute;
+    right: 500px;
+    top: 10px;
+}
+
+.absolute img {
+    width: 200px;
+    height:auto;
+    border: 1px solid #000000;
+    border-radius: 3px;
+}
+
+.sticky{
+    position: sticky;
+    left: 5px;
+    top: 5px;
+    z-index: 1000;
+
+    border: 1px solid purple;
+    background-color: plum;
+}
